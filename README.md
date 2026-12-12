@@ -18,3 +18,7 @@ npm run dev
 ```
 
 Pēc tam atver http://localhost:3000.
+
+## Publicēšana
+
+Repozitorijs ir savienots ar Vercel: katrs `git push` uz `main` zaru automātiski atjaunina lapu.

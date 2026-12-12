@@ -12,6 +12,10 @@ Vienkārša Next.js lapa, publicēta Vercel platformā.
 
 ## Palaišana lokāli
 
+Vienkāršākais veids: Windows datorā divreiz noklikšķini uz **`weblaunch.bat`**. Tas pārbauda Node.js, pirmajā reizē instalē atkarības, palaiž lapu un atver to pārlūkā.
+
+Vai ar komandām:
+
 ```bash
 npm install
 npm run dev
